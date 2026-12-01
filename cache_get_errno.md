@@ -7,7 +7,7 @@ native cache_get_errno();
 With open.mp names, from the same include:
 
 ```pawn
-native Cache_GetErrno();
+native Cache_GetErrorNumber();
 ```
 
 ## Returns

@@ -7,7 +7,7 @@ native bool:mysql_builder_clear(Builder:builder);
 With open.mp names, from the same include:
 
 ```pawn
-native bool:MySQL_BuilderClear(Builder:builder);
+native bool:MySQL_ClearBuilder(Builder:builder);
 ```
 
 ## Parameters

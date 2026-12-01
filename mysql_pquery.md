@@ -15,7 +15,7 @@ native bool:mysql_pquery(
 With open.mp names, from the same include:
 
 ```pawn
-native bool:MySQL_PQuery(
+native bool:MySQL_ParallelQuery(
     MySQL:handle,
     const query[],
     const callback[] = "",

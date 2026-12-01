@@ -7,7 +7,7 @@ native Cache:mysql_query_format(MySQL:handle, const query[], bool:use_cache, MYS
 With open.mp names, from the same include:
 
 ```pawn
-native Cache:MySQL_QueryFormat(MySQL:handle, const query[], bool:use_cache, MYSQL_TAGS:...);
+native Cache:MySQL_Query(MySQL:handle, const query[], bool:use_cache, MYSQL_TAGS:...);
 ```
 
 ## Parameters
@@ -15,7 +15,7 @@ native Cache:MySQL_QueryFormat(MySQL:handle, const query[], bool:use_cache, MYSQ
 | Parameter | Description |
 | --- | --- |
 | `MySQL:handle` | Handle to run it through. |
-| `const query[]` | The query, formatted with the values after it. |
+| `const query[]` | The query, formatted with the values after it, or taken as it is without any. |
 | `bool:use_cache` | Whether to keep its result. |
 | `MYSQL_TAGS:...` | The values of the query. |
 

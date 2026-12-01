@@ -9,7 +9,7 @@ native bool:mysql_log(E_LOGLEVEL:loglevel = ERROR | WARNING);
 With open.mp names, from the same include:
 
 ```pawn
-native bool:MySQL_Log(E_LOGLEVEL:loglevel = ERROR | WARNING);
+native bool:MySQL_SetLogLevel(E_LOGLEVEL:loglevel = ERROR | WARNING);
 ```
 
 ## Parameters

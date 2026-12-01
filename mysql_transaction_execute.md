@@ -14,7 +14,7 @@ native bool:mysql_transaction_execute(
 With open.mp names, from the same include:
 
 ```pawn
-native bool:MySQL_TransactionExecute(
+native bool:MySQL_ExecuteTransaction(
     Transaction:transaction,
     const callback[] = "",
     const format[] = "",

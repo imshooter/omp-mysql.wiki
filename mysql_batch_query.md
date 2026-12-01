@@ -7,7 +7,7 @@ native Cache:mysql_batch_query(Batch:batch, bool:use_cache = true);
 With open.mp names, from the same include:
 
 ```pawn
-native Cache:MySQL_BatchQuery(Batch:batch, bool:use_cache = true);
+native Cache:MySQL_QueryBatch(Batch:batch, bool:use_cache = true);
 ```
 
 ## Parameters

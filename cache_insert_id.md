@@ -7,7 +7,7 @@ native cache_insert_id();
 With open.mp names, from the same include:
 
 ```pawn
-native Cache_InsertID();
+native Cache_GetInsertID();
 ```
 
 ## Returns

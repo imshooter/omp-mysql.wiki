@@ -13,7 +13,7 @@ native bool:mysql_tquery(
 With open.mp names, from the same include:
 
 ```pawn
-native bool:MySQL_TQuery(
+native bool:MySQL_ThreadedQuery(
     MySQL:handle,
     const query[],
     const callback[] = "",

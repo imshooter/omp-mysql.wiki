@@ -14,7 +14,7 @@ native bool:mysql_stmt_execute(
 With open.mp names, from the same include:
 
 ```pawn
-native bool:MySQL_StmtExecute(
+native bool:MySQL_ExecuteStatement(
     Statement:statement,
     const callback[],
     const format[],

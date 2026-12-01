@@ -7,7 +7,7 @@ native bool:mysql_transaction_destroy(Transaction:transaction);
 With open.mp names, from the same include:
 
 ```pawn
-native bool:MySQL_TransactionDestroy(Transaction:transaction);
+native bool:MySQL_DestroyTransaction(Transaction:transaction);
 ```
 
 ## Parameters

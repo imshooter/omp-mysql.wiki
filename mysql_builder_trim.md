@@ -7,7 +7,7 @@ native bool:mysql_builder_trim(Builder:builder, characters);
 With open.mp names, from the same include:
 
 ```pawn
-native bool:MySQL_BuilderTrim(Builder:builder, characters);
+native bool:MySQL_TrimBuilder(Builder:builder, characters);
 ```
 
 ## Parameters

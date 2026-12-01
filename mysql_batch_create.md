@@ -9,7 +9,7 @@ native Batch:mysql_batch_create(Statement:statement);
 With open.mp names, from the same include:
 
 ```pawn
-native Batch:MySQL_BatchCreate(Statement:statement);
+native Batch:MySQL_CreateBatch(Statement:statement);
 ```
 
 ## Parameters

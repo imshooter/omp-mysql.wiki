@@ -7,7 +7,7 @@ native bool:orm_addvar_string(ORM:id, var[], var_maxlen, const columnname[]);
 With open.mp names, from the same include:
 
 ```pawn
-native bool:ORM_AddVarString(ORM:id, var[], var_maxlen, const columnname[]);
+native bool:ORM_AddVariableString(ORM:id, var[], var_maxlen, const columnname[]);
 ```
 
 ## Parameters

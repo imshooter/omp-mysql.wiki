@@ -7,7 +7,7 @@ native cache_affected_rows();
 With open.mp names, from the same include:
 
 ```pawn
-native Cache_AffectedRows();
+native Cache_GetAffectedRows();
 ```
 
 ## Returns

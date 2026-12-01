@@ -7,7 +7,7 @@ native bool:orm_clear_vars(ORM:id);
 With open.mp names, from the same include:
 
 ```pawn
-native bool:ORM_ClearVars(ORM:id);
+native bool:ORM_ClearVariables(ORM:id);
 ```
 
 ## Parameters

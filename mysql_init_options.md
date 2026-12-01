@@ -7,7 +7,7 @@ native MySQLOpt:mysql_init_options();
 With open.mp names, from the same include:
 
 ```pawn
-native MySQLOpt:MySQL_InitOptions();
+native MySQLOpt:MySQL_CreateOptions();
 ```
 
 ## Returns

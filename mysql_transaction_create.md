@@ -7,7 +7,7 @@ native Transaction:mysql_transaction_create(MySQL:handle);
 With open.mp names, from the same include:
 
 ```pawn
-native Transaction:MySQL_TransactionCreate(MySQL:handle);
+native Transaction:MySQL_CreateTransaction(MySQL:handle);
 ```
 
 ## Parameters

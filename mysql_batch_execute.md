@@ -14,7 +14,7 @@ native bool:mysql_batch_execute(
 With open.mp names, from the same include:
 
 ```pawn
-native bool:MySQL_BatchExecute(
+native bool:MySQL_ExecuteBatch(
     Batch:batch,
     const callback[] = "",
     const format[] = "",

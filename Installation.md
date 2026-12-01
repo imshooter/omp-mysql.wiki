@@ -16,7 +16,7 @@ The Linux build needs glibc 2.28 or later. OpenSSL 3.0 is linked into it, so it 
 The server prints the version of the plugin and of MariaDB Connector/C when it loads:
 
 ```
-mysql 0.5.0 with MariaDB Connector/C 3.4.11.
+mysql 0.6.0 with MariaDB Connector/C 3.4.11.
 ```
 
 A script includes it once:

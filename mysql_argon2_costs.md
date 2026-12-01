@@ -11,7 +11,7 @@ native bool:mysql_argon2_costs(
 With open.mp names, from the same include:
 
 ```pawn
-native bool:MySQL_Argon2Costs(
+native bool:MySQL_SetArgon2Costs(
     memory = MYSQL_ARGON2_MEMORY,
     iterations = MYSQL_ARGON2_ITERATIONS,
     parallelism = MYSQL_ARGON2_PARALLELISM

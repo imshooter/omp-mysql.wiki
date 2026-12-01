@@ -9,7 +9,7 @@ native Statement:mysql_stmt_prepare(MySQL:handle, const query[]);
 With open.mp names, from the same include:
 
 ```pawn
-native Statement:MySQL_StmtPrepare(MySQL:handle, const query[]);
+native Statement:MySQL_PrepareStatement(MySQL:handle, const query[]);
 ```
 
 ## Parameters

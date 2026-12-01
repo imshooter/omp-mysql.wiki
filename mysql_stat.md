@@ -11,7 +11,7 @@ native bool:mysql_stat(
 With open.mp names, from the same include:
 
 ```pawn
-native bool:MySQL_Stat(
+native bool:MySQL_GetStatus(
     destination[],
     max_len = sizeof (destination),
     MySQL:handle = MYSQL_DEFAULT_HANDLE

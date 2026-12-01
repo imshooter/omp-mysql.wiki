@@ -7,7 +7,7 @@ native mysql_batch_rows(Batch:batch);
 With open.mp names, from the same include:
 
 ```pawn
-native MySQL_BatchRows(Batch:batch);
+native MySQL_GetBatchRows(Batch:batch);
 ```
 
 ## Parameters

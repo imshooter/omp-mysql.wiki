@@ -7,7 +7,7 @@ native E_ORM_ERROR:orm_errno(ORM:id);
 With open.mp names, from the same include:
 
 ```pawn
-native E_ORM_ERROR:ORM_Errno(ORM:id);
+native E_ORM_ERROR:ORM_GetError(ORM:id);
 ```
 
 ## Parameters

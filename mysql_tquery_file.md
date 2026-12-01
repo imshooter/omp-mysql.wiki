@@ -15,7 +15,7 @@ native bool:mysql_tquery_file(
 With open.mp names, from the same include:
 
 ```pawn
-native bool:MySQL_TQueryFile(
+native bool:MySQL_ThreadedQueryFile(
     MySQL:handle,
     const file_path[],
     const callback[] = "",

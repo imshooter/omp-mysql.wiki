@@ -7,7 +7,7 @@ native bool:orm_select(ORM:id, const callback[] = "", const format[] = "", {Floa
 With open.mp names, from the same include:
 
 ```pawn
-native bool:ORM_Select(ORM:id, const callback[] = "", const format[] = "", {Float, _}:...);
+native bool:ORM_Load(ORM:id, const callback[] = "", const format[] = "", {Float, _}:...);
 ```
 
 ## Parameters

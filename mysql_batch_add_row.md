@@ -7,7 +7,7 @@ native bool:mysql_batch_add_row(Batch:batch, MYSQL_TAGS:...);
 With open.mp names, from the same include:
 
 ```pawn
-native bool:MySQL_BatchAddRow(Batch:batch, MYSQL_TAGS:...);
+native bool:MySQL_AddBatchRow(Batch:batch, MYSQL_TAGS:...);
 ```
 
 ## Parameters

@@ -7,7 +7,7 @@ native bool:mysql_transaction_add(Transaction:transaction, const query[], MYSQL_
 With open.mp names, from the same include:
 
 ```pawn
-native bool:MySQL_TransactionAdd(Transaction:transaction, const query[], MYSQL_TAGS:...);
+native bool:MySQL_AddTransactionQuery(Transaction:transaction, const query[], MYSQL_TAGS:...);
 ```
 
 ## Parameters
@@ -15,7 +15,7 @@ native bool:MySQL_TransactionAdd(Transaction:transaction, const query[], MYSQL_T
 | Parameter | Description |
 | --- | --- |
 | `Transaction:transaction` | The transaction. |
-| `const query[]` | The query, formatted with the values after it. |
+| `const query[]` | The query, formatted with the values after it, or taken as it is without any. |
 | `MYSQL_TAGS:...` | The values of the query. |
 
 ## Returns

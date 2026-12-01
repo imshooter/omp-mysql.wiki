@@ -11,7 +11,7 @@ native bool:mysql_error(
 With open.mp names, from the same include:
 
 ```pawn
-native bool:MySQL_Error(
+native bool:MySQL_GetError(
     destination[],
     max_len = sizeof (destination),
     MySQL:handle = MYSQL_DEFAULT_HANDLE

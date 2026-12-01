@@ -7,7 +7,7 @@ native mysql_transaction_steps(Transaction:transaction);
 With open.mp names, from the same include:
 
 ```pawn
-native MySQL_TransactionSteps(Transaction:transaction);
+native MySQL_GetTransactionSteps(Transaction:transaction);
 ```
 
 ## Parameters

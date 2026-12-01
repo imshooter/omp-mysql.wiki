@@ -12,7 +12,7 @@ native bool:mysql_builder_tquery(
 With open.mp names, from the same include:
 
 ```pawn
-native bool:MySQL_BuilderTQuery(
+native bool:MySQL_ThreadedQueryBuilder(
     Builder:builder,
     const callback[] = "",
     const format[] = "",

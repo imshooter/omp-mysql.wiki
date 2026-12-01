@@ -6,12 +6,6 @@ The server stops while it waits, so it suits the tables made at start up. A save
 native Cache:mysql_query(MySQL:handle, const query[], bool:use_cache = true);
 ```
 
-With open.mp names, from the same include:
-
-```pawn
-native Cache:MySQL_Query(MySQL:handle, const query[], bool:use_cache = true);
-```
-
 ## Parameters
 
 | Parameter | Description |

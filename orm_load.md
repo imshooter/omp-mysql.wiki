@@ -4,12 +4,6 @@ Read the row with the key of an ORM into its variables, as [`orm_select`](orm_se
 native bool:orm_load(ORM:id, const callback[] = "", const format[] = "", {Float, _}:...);
 ```
 
-With open.mp names, from the same include:
-
-```pawn
-native bool:ORM_Load(ORM:id, const callback[] = "", const format[] = "", {Float, _}:...);
-```
-
 ## Parameters
 
 | Parameter | Description |

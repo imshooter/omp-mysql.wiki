@@ -7,7 +7,7 @@ native Cache:mysql_stmt_query(Statement:statement, bool:use_cache, MYSQL_TAGS:..
 With open.mp names, from the same include:
 
 ```pawn
-native Cache:MySQL_StmtQuery(Statement:statement, bool:use_cache, MYSQL_TAGS:...);
+native Cache:MySQL_QueryStatement(Statement:statement, bool:use_cache, MYSQL_TAGS:...);
 ```
 
 ## Parameters

@@ -9,7 +9,7 @@ native Builder:mysql_builder_create(MySQL:handle, const text[] = "", MYSQL_TAGS:
 With open.mp names, from the same include:
 
 ```pawn
-native Builder:MySQL_BuilderCreate(MySQL:handle, const text[] = "", MYSQL_TAGS:...);
+native Builder:MySQL_CreateBuilder(MySQL:handle, const text[] = "", MYSQL_TAGS:...);
 ```
 
 ## Parameters
@@ -17,7 +17,7 @@ native Builder:MySQL_BuilderCreate(MySQL:handle, const text[] = "", MYSQL_TAGS:.
 | Parameter | Description |
 | --- | --- |
 | `MySQL:handle` | Handle whose escaping is used and which runs it. |
-| `const text[] = ""` | The first piece, formatted with the values after it. |
+| `const text[] = ""` | The first piece, formatted with the values after it, or taken as it is without any. |
 | `MYSQL_TAGS:...` | The values of the piece. |
 
 ## Returns

@@ -7,7 +7,7 @@ native bool:mysql_batch_destroy(Batch:batch);
 With open.mp names, from the same include:
 
 ```pawn
-native bool:MySQL_BatchDestroy(Batch:batch);
+native bool:MySQL_DestroyBatch(Batch:batch);
 ```
 
 ## Parameters

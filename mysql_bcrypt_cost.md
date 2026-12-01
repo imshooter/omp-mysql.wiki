@@ -7,7 +7,7 @@ native bool:mysql_bcrypt_cost(cost = MYSQL_BCRYPT_COST);
 With open.mp names, from the same include:
 
 ```pawn
-native bool:MySQL_BcryptCost(cost = MYSQL_BCRYPT_COST);
+native bool:MySQL_SetBcryptCost(cost = MYSQL_BCRYPT_COST);
 ```
 
 ## Parameters

@@ -11,7 +11,11 @@ native bool:mysql_transaction_add_stmt(
 With open.mp names, from the same include:
 
 ```pawn
-native bool:MySQL_TransactionAddStmt(Transaction:transaction, Statement:statement, MYSQL_TAGS:...);
+native bool:MySQL_AddTransactionStatement(
+    Transaction:transaction,
+    Statement:statement,
+    MYSQL_TAGS:...
+);
 ```
 
 ## Parameters

@@ -7,7 +7,7 @@ native bool:mysql_builder_destroy(Builder:builder);
 With open.mp names, from the same include:
 
 ```pawn
-native bool:MySQL_BuilderDestroy(Builder:builder);
+native bool:MySQL_DestroyBuilder(Builder:builder);
 ```
 
 ## Parameters

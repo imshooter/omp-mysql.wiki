@@ -7,7 +7,7 @@ native bool:orm_addvar_int(ORM:id, &var, const columnname[]);
 With open.mp names, from the same include:
 
 ```pawn
-native bool:ORM_AddVarInt(ORM:id, &var, const columnname[]);
+native bool:ORM_AddVariableInt(ORM:id, &var, const columnname[]);
 ```
 
 ## Parameters

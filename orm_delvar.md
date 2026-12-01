@@ -7,7 +7,7 @@ native bool:orm_delvar(ORM:id, const columnname[]);
 With open.mp names, from the same include:
 
 ```pawn
-native bool:ORM_DelVar(ORM:id, const columnname[]);
+native bool:ORM_RemoveVariable(ORM:id, const columnname[]);
 ```
 
 ## Parameters

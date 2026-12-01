@@ -12,24 +12,12 @@ native bool:mysql_pquery_format(
 );
 ```
 
-With open.mp names, from the same include:
-
-```pawn
-native bool:MySQL_PQueryFormat(
-    MySQL:handle,
-    const query[],
-    const callback[],
-    const format[],
-    MYSQL_TAGS:...
-);
-```
-
 ## Parameters
 
 | Parameter | Description |
 | --- | --- |
 | `MySQL:handle` | Handle to send it through. |
-| `const query[]` | The query, formatted with the values after those of the public. |
+| `const query[]` | The query, formatted with the values after those of the public, or sent as it is without any. |
 | `const callback[]` | Public to call, or `""`. |
 | `const format[]` | Letters of the values the public receives, or `""`. |
 | `MYSQL_TAGS:...` | The values of the public, then those of the query. |

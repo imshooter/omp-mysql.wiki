@@ -9,7 +9,7 @@ native mysql_errno(MySQL:handle = MYSQL_DEFAULT_HANDLE);
 With open.mp names, from the same include:
 
 ```pawn
-native MySQL_Errno(MySQL:handle = MYSQL_DEFAULT_HANDLE);
+native MySQL_GetErrorNumber(MySQL:handle = MYSQL_DEFAULT_HANDLE);
 ```
 
 ## Parameters

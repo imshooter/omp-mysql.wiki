@@ -7,7 +7,7 @@ native bool:orm_addvar_float(ORM:id, &Float:var, const columnname[]);
 With open.mp names, from the same include:
 
 ```pawn
-native bool:ORM_AddVarFloat(ORM:id, &Float:var, const columnname[]);
+native bool:ORM_AddVariableFloat(ORM:id, &Float:var, const columnname[]);
 ```
 
 ## Parameters

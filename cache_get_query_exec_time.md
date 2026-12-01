@@ -7,7 +7,7 @@ native cache_get_query_exec_time(E_MYSQL_EXECTIME_UNIT:unit = MICROSECONDS);
 With open.mp names, from the same include:
 
 ```pawn
-native Cache_GetQueryExecTime(E_MYSQL_EXECTIME_UNIT:unit = MICROSECONDS);
+native Cache_GetQueryExecutionTime(E_MYSQL_EXECTIME_UNIT:unit = MICROSECONDS);
 ```
 
 ## Parameters

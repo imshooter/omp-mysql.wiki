@@ -7,7 +7,7 @@ native mysql_builder_length(Builder:builder);
 With open.mp names, from the same include:
 
 ```pawn
-native MySQL_BuilderLength(Builder:builder);
+native MySQL_GetBuilderLength(Builder:builder);
 ```
 
 ## Parameters

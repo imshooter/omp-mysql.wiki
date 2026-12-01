@@ -7,7 +7,7 @@ native cache_warning_count();
 With open.mp names, from the same include:
 
 ```pawn
-native Cache_WarningCount();
+native Cache_GetWarningCount();
 ```
 
 ## Returns

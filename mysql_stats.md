@@ -13,7 +13,7 @@ native bool:mysql_stats(
 With open.mp names, from the same include:
 
 ```pawn
-native bool:MySQL_Stats(
+native bool:MySQL_GetStats(
     &sent,
     &failed,
     &Float:average,

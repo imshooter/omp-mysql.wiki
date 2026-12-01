@@ -7,7 +7,7 @@ native Cache:mysql_builder_query(Builder:builder, bool:use_cache = true);
 With open.mp names, from the same include:
 
 ```pawn
-native Cache:MySQL_BuilderQuery(Builder:builder, bool:use_cache = true);
+native Cache:MySQL_QueryBuilder(Builder:builder, bool:use_cache = true);
 ```
 
 ## Parameters

@@ -7,7 +7,7 @@ native bool:mysql_builder_append(Builder:builder, const text[], MYSQL_TAGS:...);
 With open.mp names, from the same include:
 
 ```pawn
-native bool:MySQL_BuilderAppend(Builder:builder, const text[], MYSQL_TAGS:...);
+native bool:MySQL_AppendBuilder(Builder:builder, const text[], MYSQL_TAGS:...);
 ```
 
 ## Parameters
@@ -15,7 +15,7 @@ native bool:MySQL_BuilderAppend(Builder:builder, const text[], MYSQL_TAGS:...);
 | Parameter | Description |
 | --- | --- |
 | `Builder:builder` | The builder. |
-| `const text[]` | The piece, formatted with the values after it. |
+| `const text[]` | The piece, formatted with the values after it, or taken as it is without any. |
 | `MYSQL_TAGS:...` | The values of the piece. |
 
 ## Returns

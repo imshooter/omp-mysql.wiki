@@ -7,7 +7,7 @@ native bool:mysql_global_options(E_MYSQL_GLOBAL_OPTION:type, value);
 With open.mp names, from the same include:
 
 ```pawn
-native bool:MySQL_GlobalOptions(E_MYSQL_GLOBAL_OPTION:type, value);
+native bool:MySQL_SetGlobalOption(E_MYSQL_GLOBAL_OPTION:type, value);
 ```
 
 ## Parameters

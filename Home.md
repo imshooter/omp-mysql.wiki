@@ -1,11 +1,11 @@
 > [!NOTE]
 > mysql is experimental and already runs in production. Its natives may still change from one version to the next. It was made with Claude Opus 5.5, a model by [Anthropic](https://www.anthropic.com).
 
-mysql is a MySQL and MariaDB plugin for open.mp and SA-MP. The same binary loads as an open.mp component or as a legacy plugin. Its natives keep the names SA-MP scripts have long used for MySQL, as `mysql_tquery` and `cache_get_value_name_int`, and each comes again with an open.mp name, as `MySQL_TQuery` and `Cache_GetValueNameInt`, in the same include.
+mysql is a MySQL and MariaDB plugin for open.mp and SA-MP. The same binary loads as an open.mp component or as a legacy plugin. Its natives keep the names SA-MP scripts have long used for MySQL, as `mysql_tquery` and `cache_get_value_name_int`, and they come again with open.mp names in full words, as `MySQL_ThreadedQuery` and `Cache_GetValueNameInt`, in the same include.
 
 Every connection runs on a thread of its own, and a finished query calls its public on the next server tick, so the game never waits for the database. The plugin formats and escapes queries, prepares statements and sends their rows in bulk, runs transactions, maps rows to variables, reads JSON cells, and hashes passwords with Argon2id or bcrypt off the game thread.
 
-This wiki describes version 0.5.0.
+This wiki describes version 0.6.0.
 
 ## Guides
 

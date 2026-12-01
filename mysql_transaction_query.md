@@ -7,7 +7,7 @@ native Cache:mysql_transaction_query(Transaction:transaction, bool:use_cache = t
 With open.mp names, from the same include:
 
 ```pawn
-native Cache:MySQL_TransactionQuery(Transaction:transaction, bool:use_cache = true);
+native Cache:MySQL_QueryTransaction(Transaction:transaction, bool:use_cache = true);
 ```
 
 ## Parameters
