@@ -1,11 +1,11 @@
 ## Files
 
-A release has a zip for Windows and one for Linux, each with the binary, `mysql.inc` and the licenses of the libraries linked into it.
+A release has four zips: `omp-windows-x86` and `omp-linux-x86` for open.mp, `samp-windows-x86` and `samp-linux-x86` for SA-MP. Each has the binary, `mysql.inc` and the licenses of the libraries linked into it, laid out for its server. The binary is the same in all of them.
 
 | File | Where it goes |
 | --- | --- |
 | `mysql.dll` or `mysql.so` | `components` on open.mp, or `plugins` as a legacy plugin |
-| `mysql.inc` | the include folder of the compiler |
+| `mysql.inc` | the include folder of the compiler, `qawno/include` or `pawno/include` |
 
 On SA-MP, add the binary to the `plugins` line of `server.cfg`. On open.mp, a binary in `plugins` is listed in `legacy_plugins` of `config.json`, and one in `components` needs no setting.
 
