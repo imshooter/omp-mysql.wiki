@@ -22,9 +22,10 @@ public OnPlayersRead() {
 ## Cells
 
 - [cache_get_value_name](cache_get_value_name) and [cache_get_value_index](cache_get_value_index) read a cell as text. A NULL cell reads as `NULL`.
-- The `_int`, `_float` and `_bool` natives read numbers into a variable and return `false`, leaving it as it was, when the cell is NULL or missing.
+- The `_int`, `_float` and `_bool` natives read numbers into a variable and return `false`, leaving it as it was, when the cell is NULL or missing. A `BIT` cell reads as its number.
 - [cache_is_value_name_null](cache_is_value_name_null) and [cache_is_value_index_null](cache_is_value_index_null) tell whether a cell is NULL.
-- `cache_get_value`, `cache_get_value_int`, `cache_get_value_float`, `cache_get_value_bool` and `cache_is_value_null` read by name when the field is written between quotes, and by index otherwise.
+- [cache_get_value_name_length](cache_get_value_name_length) and [cache_get_value_index_length](cache_get_value_index_length) give the length of a cell as a string, for an array made to its size.
+- `cache_get_value`, `cache_get_value_int`, `cache_get_value_float`, `cache_get_value_bool`, `cache_get_value_length` and `cache_is_value_null` read by name when the field is written between quotes, and by index otherwise.
 - [cache_get_row](cache_get_row) reads the fields of a row in order into variables, with a format such as `"s[37]is[64]f"`.
 
 ## Results and fields
@@ -34,6 +35,10 @@ public OnPlayersRead() {
 ## Saved caches
 
 The cache of a public is freed when the public returns. [cache_save](cache_save) keeps it, as a new cache each time it is called. [cache_set_active](cache_set_active) makes a saved cache the active one again, [cache_unset_active](cache_unset_active) leaves none active, and [cache_delete](cache_delete) frees it.
+
+When the active cache is deleted, the one active before it is active again. A function that waits for a query of its own inside a public and deletes the cache leaves the public reading its own answer.
+
+The rows of a saved cache stay in memory until it is deleted. The log tells when a script keeps a thousand of them, with the query of the last one.
 
 ## About the query
 

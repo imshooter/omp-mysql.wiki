@@ -32,4 +32,4 @@ native MySQL_EscapeString(
 ## Returns
 
 - The length of the escaped string.
-- `0` when it does not fit, and the array is left empty, or the handle does not exist.
+- `-1` when it does not fit, and the array is left as it was, or the handle is not connected.

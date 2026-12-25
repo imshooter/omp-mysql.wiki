@@ -1,4 +1,4 @@
-Free a saved cache. When it is active, no cache is active after it.
+Free a saved cache. When it is active, the one active before it is active again, as the answer of the public that runs.
 
 ```pawn
 native bool:cache_delete(Cache:cache_id);

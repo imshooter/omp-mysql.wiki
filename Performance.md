@@ -18,6 +18,6 @@ Measured on one computer against MariaDB 10.4 on the same machine, open.mp 1.6.7
 
 ## What costs what
 
-- The game thread only formats a query and hands it to a connection. The rows are copied out of the client library on the thread of the connection, so a large result costs the game thread nothing until it is read.
+- The game thread only formats a query and hands it to a connection. The rows are copied out of the client library on the thread of the connection, so a large result costs the game thread nothing until it is read. A saved cache stays in memory until [cache_delete](cache_delete).
 - Writes in order wait for the server to write each one to disk. Many of them run fastest in a [transaction](Transactions) or a [batch](Prepared-Statements#batches).
 - Parallel writes gain from more connections in the pool, up to what the disk and the server take. Each connection is a thread of the plugin and a connection of the server, so the pool stays small by default.

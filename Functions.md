@@ -53,14 +53,16 @@ Every native and callback of `mysql.inc`, by subject. Most natives also have an 
 | [cache_get_value_index_float](cache_get_value_index_float) | `Cache_GetValueIndexFloat` | Read a cell of the active cache as a float, by the index of its field. |
 | [cache_get_value_index_bool](cache_get_value_index_bool) | `Cache_GetValueIndexBool` | Read a cell of the active cache as a bool, by the index of its field. |
 | [cache_is_value_index_null](cache_is_value_index_null) | `Cache_IsValueIndexNull` | Whether a cell of the active cache is NULL, by the index of its field. |
+| [cache_get_value_index_length](cache_get_value_index_length) | `Cache_GetValueIndexLength` | The length of a cell of the active cache as a string, by the index of its field, for an array made to its size. |
 | [cache_get_value_name](cache_get_value_name) | `Cache_GetValueName` | Read a cell of the active cache as a string, by the name of its field. |
 | [cache_get_value_name_int](cache_get_value_name_int) | `Cache_GetValueNameInt` | Read a cell of the active cache as an integer, by the name of its field. |
 | [cache_get_value_name_float](cache_get_value_name_float) | `Cache_GetValueNameFloat` | Read a cell of the active cache as a float, by the name of its field. |
 | [cache_get_value_name_bool](cache_get_value_name_bool) | `Cache_GetValueNameBool` | Read a cell of the active cache as a bool, by the name of its field. |
 | [cache_is_value_name_null](cache_is_value_name_null) | `Cache_IsValueNameNull` | Whether a cell of the active cache is NULL, by the name of its field. |
+| [cache_get_value_name_length](cache_get_value_name_length) | `Cache_GetValueNameLength` | The length of a cell of the active cache as a string, by the name of its field, for an array made to its size. |
 | [cache_get_row](cache_get_row) | `Cache_GetRow` | Read the fields of a row of the active cache, in order, into variables. |
 | [cache_save](cache_save) | `Cache_Save` | Keep the active cache after its public returns. |
-| [cache_delete](cache_delete) | `Cache_Delete` | Free a saved cache. When it is active, no cache is active after it. |
+| [cache_delete](cache_delete) | `Cache_Delete` | Free a saved cache. When it is active, the one active before it is active again, as the answer of the public that runs. |
 | [cache_set_active](cache_set_active) | `Cache_SetActive` | Make a saved cache the active one, until the public that runs returns, or until another is chosen. |
 | [cache_unset_active](cache_unset_active) | `Cache_UnsetActive` | Leave no cache active. |
 | [cache_is_any_active](cache_is_any_active) | `Cache_IsAnyActive` | Whether a cache is active. |

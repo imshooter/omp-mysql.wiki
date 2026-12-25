@@ -1,5 +1,7 @@
 Close a handle after the queries it is running.
 
+It stays open while another script that connected with the same settings has it.
+
 ```pawn
 native bool:mysql_close(MySQL:handle = MYSQL_DEFAULT_HANDLE);
 ```
@@ -18,5 +20,5 @@ native bool:MySQL_Close(MySQL:handle = MYSQL_DEFAULT_HANDLE);
 
 ## Returns
 
-- `true` when it was closed.
+- `true` when it was closed, or left to the other scripts.
 - `false` when it does not exist.

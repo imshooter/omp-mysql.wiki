@@ -1,6 +1,6 @@
 Send the queries of a file in `scriptfiles`, one after another, and call a public when they are done.
 
-The queries are split at semicolons outside quotes and comments. They stop at the first that fails. Each query gives a result of the cache, which [`cache_set_result`](cache_set_result) chooses.
+The queries are split at semicolons outside quotes and comments, or at what a `DELIMITER` line sets. They stop at the first that fails. Each query gives a result of the cache, which [`cache_set_result`](cache_set_result) chooses.
 
 ```pawn
 native bool:mysql_tquery_file(

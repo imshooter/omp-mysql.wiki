@@ -1,1 +1,1 @@
-mysql 0.6.0 · [Repository](https://github.com/imshooter/omp-mysql) · [Releases](https://github.com/imshooter/omp-mysql/releases) · [MIT License](https://github.com/imshooter/omp-mysql/blob/main/LICENSE)
+mysql 0.6.0 · [Repository](https://github.com/imshooter/mysql-extended) · [Releases](https://github.com/imshooter/mysql-extended/releases) · [MIT License](https://github.com/imshooter/mysql-extended/blob/main/LICENSE)

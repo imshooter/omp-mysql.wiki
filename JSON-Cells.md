@@ -26,4 +26,20 @@ public OnBagRead() {
 | [cache_get_json_value](cache_get_json_value) | a value as text, objects and arrays as their JSON |
 | [cache_get_json_int](cache_get_json_int), [cache_get_json_float](cache_get_json_float), [cache_get_json_bool](cache_get_json_bool) | a value into a variable |
 
-The types are `MYSQL_JSON_NONE` for a missing value, `MYSQL_JSON_NULL`, `MYSQL_JSON_BOOL`, `MYSQL_JSON_INT`, `MYSQL_JSON_FLOAT`, `MYSQL_JSON_STRING`, `MYSQL_JSON_ARRAY` and `MYSQL_JSON_OBJECT`. `%j` writes a string as a JSON string inside a query.
+The types are `MYSQL_JSON_NONE` for a missing value, `MYSQL_JSON_NULL`, `MYSQL_JSON_BOOL`, `MYSQL_JSON_INT`, `MYSQL_JSON_FLOAT`, `MYSQL_JSON_STRING`, `MYSQL_JSON_ARRAY` and `MYSQL_JSON_OBJECT`.
+
+## Writing
+
+`%j` writes a string as a JSON string, between double quotes. Inside a string literal of the query it is escaped for it too, so a document can be written right there.
+
+```pawn
+new MySQL:gDatabase;
+
+stock SaveNote(playerid, const note[]) {
+    mysql_send(gDatabase, "UPDATE players SET data = '{\"note\": %j, \"level\": %i}' WHERE id = %i", note, GetPlayerScore(playerid), playerid);
+}
+```
+
+A document made in an array first goes into the query with `%q`, as any other text.
+
+A longer document is made in a [builder](mysql_builder_create) and given to a [prepared statement](Prepared-Statements), where `%Q` binds the text of the builder.

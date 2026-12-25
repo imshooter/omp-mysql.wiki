@@ -63,7 +63,7 @@ stock SaveScores() {
 
 ## From a file
 
-[mysql_tquery_file](mysql_tquery_file) and [mysql_query_file](mysql_query_file) run the queries of a file in `scriptfiles`, split at semicolons outside quotes and comments. They stop at the first that fails, and each gives a result of the cache.
+[mysql_tquery_file](mysql_tquery_file) and [mysql_query_file](mysql_query_file) run the queries of a file in `scriptfiles`, split at semicolons outside quotes and comments, or at what a `DELIMITER` line sets, as in the files other tools write. They stop at the first that fails, and each gives a result of the cache.
 
 ## Formatting into an array
 
