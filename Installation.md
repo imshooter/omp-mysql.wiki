@@ -1,6 +1,6 @@
 ## Files
 
-A release has four zips: `omp-windows-x86` and `omp-linux-x86` for open.mp, `samp-windows-x86` and `samp-linux-x86` for SA-MP. Each has the binary, `mysql.inc` and the licenses of the libraries linked into it, laid out for its server. The binary is the same in all of them.
+A release has five zips: `omp-windows-x86` and `omp-linux-x86` for open.mp, `omp-windows-x64` for its 64 bit server, `samp-windows-x86` and `samp-linux-x86` for SA-MP. Each has the binary, `mysql.inc` and the licenses of the libraries linked into it, laid out for its server. The 32 bit binary is the same for open.mp and SA-MP.
 
 | File | Where it goes |
 | --- | --- |
@@ -16,7 +16,7 @@ The Linux build needs glibc 2.28 or later. OpenSSL 3.0 is linked into it, so it 
 The server prints the version of the plugin and of MariaDB Connector/C when it loads:
 
 ```
-mysql 0.6.0 with MariaDB Connector/C 3.4.11.
+mysql 0.7.0 with MariaDB Connector/C 3.4.11.
 ```
 
 A script includes it once:
