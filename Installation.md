@@ -1,6 +1,6 @@
 ## Files
 
-A release has five zips: `omp-windows-x86` and `omp-linux-x86` for open.mp, `omp-windows-x64` for its 64 bit server, `samp-windows-x86` and `samp-linux-x86` for SA-MP. Each has the binary, `mysql.inc` and the licenses of the libraries linked into it, laid out for its server. The 32 bit binary is the same for open.mp and SA-MP.
+A release has six zips: `omp-windows-x86` and `omp-linux-x86` for open.mp, `omp-windows-x64` and `omp-linux-x64` for its 64 bit server, `samp-windows-x86` and `samp-linux-x86` for SA-MP. Each has the binary, `mysql.inc` and the licenses of the libraries linked into it, laid out for its server. The 32 bit binary is the same for open.mp and SA-MP.
 
 | File | Where it goes |
 | --- | --- |
